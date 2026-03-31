@@ -1,0 +1,130 @@
+/*Responsive container*/
+@media (max-width: 960px){
+  .container{
+    width: 700px;
+  }
+}
+@media (max-width: 720px){
+  .container{
+    width: 500px;
+  }
+}
+@media (max-width: 540px){
+  .container{
+    width: 300px;
+  }
+}
+
+body{
+    margin: 0px;
+    background-color: #EFF9F0;
+}
+
+h1{
+  font-family: Roboto;
+  letter-spacing: 2px;
+  font-size: 38px;
+  font-weight: bolder;
+}
+
+p{
+  font-family: Gelasio;
+  font-size: 18px;
+}
+
+a{
+  text-decoration: none;
+}
+
+.avatar{
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+}
+
+.banner{
+  background-image: linear-gradient(-225deg, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.2) 50%), url(../images/Luminal.JPG);
+  color: white;
+  padding: 150px 0px;
+  background-size: cover;
+  background-position: center;
+  margin-bottom: 80px;
+}
+
+.banner h2{
+  margin-bottom: 45px;
+}
+
+.btn-blue{
+  background-color: #1E91D6;
+  padding: 15px 20px;
+  border-radius: 4px;
+  color: white;
+  font-weight: bold;
+}
+
+a:hover {
+  color: #101935;
+}
+
+.btn-blue:hover {
+  background-color: #101935;
+  color: white;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap; 
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+  background-color: white;
+  box-shadow: 0px 10px 30px rgba(0,0,0,0.3);
+  margin: 10px;
+  flex-basis: 200px;
+}
+.card img {
+  width: 125px;
+}
+.card h3 {
+  flex-grow: 1;
+  font-size: 25px;
+  padding-left: 20px;
+  margin-bottom: 80px;
+}
+
+.container{
+  width: 800px;
+  margin: 0 auto;
+}
+
+.profile {
+  background-color: #1E91D6;
+  padding: 15px 20px;
+  border-radius: 4px;
+  color: white;
+  font-weight: bold;
+}
+
+.profile:hover {
+  background-color: #101935;
+  color: white;
+}
+
+.container h2 {
+  font-size: 30px;
+}
+
+.presentation {
+  background-color: white;
+    padding: 40px;
+    padding-top: 15px;
+    box-shadow: 0px 10px 30px rgba(0,0,0,0.1);
+    border-radius: 4px;
+    margin: 20px 0px;
+    text-align: center;
+}
